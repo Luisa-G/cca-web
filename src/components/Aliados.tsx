@@ -105,7 +105,7 @@ export function Aliados() {
                   key={a.name}
                   className="rounded-xl border border-border overflow-hidden flex flex-col"
                 >
-                  <div className="p-6 flex flex-col gap-3 flex-1 bg-surface">
+                  <div className="p-6 flex flex-col gap-3 flex-1 bg-muted">
                     <p className="text-md font-semibold text-muted-foreground text-center">
                       {a.name}
                     </p>

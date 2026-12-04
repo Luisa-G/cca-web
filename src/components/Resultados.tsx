@@ -64,6 +64,16 @@ export function Resultados() {
             </motion.div>
           ))}
         </div>
+        <div className="flex justify-center mt-8">
+          <a
+          href="https://www.canva.com/design/DAHczlx7Fao/sk2611MMT3vyT-ukLmQyKA/view"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-accent text-input text-md px-6 py-3 rounded-full font-medium border-2 border-accent hover:bg-input hover:text-accent transition-colors"
+          >
+            Resultados en detalle
+          </a>
+        </div>
       </div>
     </section>
   );

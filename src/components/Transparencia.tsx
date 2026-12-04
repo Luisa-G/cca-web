@@ -13,10 +13,10 @@ export function Transparencia() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="text-3xl md:text-4xl font-serif text-accent mb-6">Transparencia</h2>
-            <p className="text-lg text-muted-foreground">Agregar contenido</p>
+            <p className="text-md md:text-lg text-muted-foreground pb-2 text-justify">Informe Anual 2025</p>
           </motion.div>
         </div>
-                <div
+        <div
           style={{
             position: 'relative',
             width: '70%',
@@ -44,24 +44,23 @@ export function Transparencia() {
               padding: 0,
               margin: 0,
             }}
-            src="https://www.canva.com/design/DAHHilBvTHA/d0fEr7Ez1yZXxYObDRd_3g/view?embed"
+            src="https://www.canva.com/design/DAHcJIs6B9Y/-4Hd9hbkLO_LthtrLi0khA/view?embed"
             allow="fullscreen"
           />
         </div>
 
         {/* Link con clases Tailwind consistentes con el resto del componente */}
         <a
-          href="https://www.canva.com/design/DAHHilBvTHA/d0fEr7Ez1yZXxYObDRd_3g/view?utm_content=DAHHilBvTHA&utm_campaign=designshare&utm_medium=embeds&utm_source=link"
+          href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHcJIs6B9Y&#x2F;-4Hd9hbkLO_LthtrLi0khA&#x2F;view?utm_content=DAHcJIs6B9Y&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link"
           target="_blank"
           rel="noopener noreferrer"
           className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200"
         >
-          Informe de Cultura Ambiental CCA
+          Informe Anual 2025
         </a>
-
-        
-
       </div>
     </section>
   );
 }
+
+
