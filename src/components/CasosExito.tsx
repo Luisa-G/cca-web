@@ -1,21 +1,21 @@
-import galleryPlaceholder from "@/assets/images/gallery-2.png";
+import galleryPlaceholder from "@/assets/images/gallery.png";
 
 // TODO: reemplazar con los dos casos reales
 const casos = [
   {
-    title: "Nombre de la instalación o proyecto",
-    intro: "Ciudad, Estado",
+    title: "Caso",
+    intro: "Lugar",
     description:
-      "Describe en dos o tres frases cómo cooperaron gobierno y sociedad, y qué resultados ha tenido.",
-    image: galleryPlaceholder,
+      "Descripción",
+    image: "",
     link: "#",
   },
   {
-    title: "Nombre de la instalación o proyecto",
-    intro: "Ciudad, Estado",
+    title: "Caso",
+    intro: "Lugar",
     description:
-      "Describe en dos o tres frases cómo cooperaron gobierno y sociedad, y qué resultados ha tenido.",
-    image: galleryPlaceholder,
+      "Descripción",
+    image: "",
     link: "#",
   },
 ];

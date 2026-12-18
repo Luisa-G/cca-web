@@ -1,4 +1,7 @@
-import galleryPlaceholder from '@/assets/images/gallery-2.png';
+import capacitacion from '@/assets/images/prog-capac.png';
+import reciclables from '@/assets/images/prog-material.png';
+import comparte from '@/assets/images/prog-comparte.jpeg';
+import politica from '@/assets/images/prog-politica.png';
 
 const items = [
   {
@@ -6,7 +9,7 @@ const items = [
     intro: "Compartimos conocimiento con organizaciones y ciudadanos",
     description:
       "La capacitación y la sensibilización son una parte fundamental para crear conciencia en las y los chihuahuenses respecto a la responsabilidad con el medio ambiente. Lo hacemos a través de cursos y talleres.",
-    image: galleryPlaceholder,
+    image: capacitacion,
     link: "/que-hacemos/sensibilizacion",
   },
   {
@@ -14,7 +17,7 @@ const items = [
     intro: "Reintegramos los materiales a los procesos. ¡Es fácil empezar!",
     description:
       "Toda la familia puede participar en crear un futuro sostenible. La finalidad es mejorar hábitos de consumo de las familias a través de la separación de los materiales reciclables",
-    image: galleryPlaceholder,
+    image: reciclables,
     link: "/que-hacemos/reciclables-domesticos",
   },
   {
@@ -22,7 +25,7 @@ const items = [
     intro: "Si ya no lo necesitas ¡Compártelo! Para alguien más puede ser muy valioso",
     description:
       "Somos un canal de comunicación que conecta a personas y comunidades. A través de nuestros chats de WhatsApp, facilitamos el intercambio de artículos y materiales con vida útil, para que puedan ser reutilizados por alguien más.",
-    image: galleryPlaceholder,
+    image: comparte,
     link: null,
   },
   {
@@ -30,7 +33,7 @@ const items = [
     intro: "Trabajando juntos logramos cambios a largo plazo",
     description:
       "A través de audiencias públicas, mesas técnicas y conversaciones colaborativas, promovemos la creación e implementación de políticas públicas a favor de un  medio ambiente sano para todos los chihuahuenses.",
-    image: galleryPlaceholder,
+    image: politica,
     link: "/que-hacemos/incidencia-politica-publica",
   },
 ];

@@ -21,28 +21,28 @@ type Aliado = {
 // con insignia en el carrusel y en el bloque "Cursos con nuestros aliados".
 const aliados: Aliado[] = [
   {
-    name: "Aliado 1",
+    name: "Aliado",
     logo: "/aliados/aliado-1.png",
     url: "#",
     curso: {
-      titulo: "Nombre del curso",
-      descripcion: "Describe en una o dos frases de qué trata el curso y a quién va dirigido.",
+      titulo: "curso",
+      descripcion: "Descripción",
       url: "#",
     },
   },
   {
-    name: "Aliado 2",
+    name: "Aliado",
     logo: "/aliados/aliado-2.png",
     url: "#",
     curso: {
-      titulo: "Nombre del curso",
-      descripcion: "Describe en una o dos frases de qué trata el curso y a quién va dirigido.",
+      titulo: "curso",
+      descripcion: "Descripción",
       url: "#",
     },
   },
-  { name: "Aliado 3", logo: "/aliados/aliado-3.png", url: "#" },
-  { name: "Aliado 4", logo: "/aliados/aliado-4.png", url: "#" },
-  { name: "Aliado 5", logo: "/aliados/aliado-5.png", url: "#" },
+  { name: "Aliado", logo: "/aliados/aliado-3.png", url: "#" },
+  { name: "Aliado", logo: "/aliados/aliado-4.png", url: "#" },
+  { name: "Aliado", logo: "/aliados/aliado-5.png", url: "#" },
 ];
 
 const btn =

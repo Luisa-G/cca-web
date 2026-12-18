@@ -33,12 +33,6 @@ const people = [
     image: team4,
   },
   {
-    title: "Daniela Martínez",
-    tag: "Lic. en Administración Financiera",
-    description: "“Considero la consciencia y responsabilidad individual muy importante en todos los aspectos; es vital para la conservación de la vida, el cuidar de los recursos que tenemos”.",
-    image: team5,
-  },
-  {
     title: "Luis Delgado",
     tag: "Técnico en Animal Sc",
     description: "“Cada vez es más importante crear conciencia en la gente sobre el cuidado del planeta”.",

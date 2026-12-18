@@ -1,4 +1,5 @@
-import galleryPlaceholder from "@/assets/images/gallery-2.png";
+import hagamosComposta from "@/assets/images/logo-hag-composta.png";
+import eComposta from "@/assets/images/logo-ecomposta.png";
 
 interface Organizacion {
   nombre: string;
@@ -10,15 +11,15 @@ interface Organizacion {
 const ORGANIZACIONES: Organizacion[] = [
   {
     nombre: "Hagamos Composta y Hagamos Poposta",
-    logo: galleryPlaceholder,
-    url: "https://example.com",
+    logo: hagamosComposta,
+    url: "",
     descripcion:
       "Recolección de residuos orgánicos para su transformación en composta. Se tiene también el servicio de compostaje a partir de heces animales.",
   },
   {
     nombre: "Ecomposta",
-    logo: galleryPlaceholder,
-    url: "https://example.com",
+    logo: eComposta,
+    url: "",
     descripcion:
       "Servicio de recolección de residuos orgánicos para generar composta.",
   },

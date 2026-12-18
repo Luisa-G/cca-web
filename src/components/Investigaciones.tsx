@@ -1,4 +1,4 @@
-import galleryPlaceholder from "@/assets/images/gallery-2.png";
+import invGen from "@/assets/images/inv-gen.png";
 
 // TODO: reemplazar con los tres estudios reales de CCA
 const estudios = [
@@ -7,7 +7,7 @@ const estudios = [
     intro: "Investigación para conocer consumo de vidrio",
     description:
       "Se hizo una investigación para conocer el consumo de vidrio en los hogares de ingreso medio alto, con el fin de diseñar un programa para recolectar, reusar y reciclar vidrio en la ciudad de Chihuahua. Resultados: 1,800 frascos se han reutilizados y 42 floreros han reutilizados.",
-    image: galleryPlaceholder,
+    image: invGen,
     link: "#", // PDF en /public o enlace externo
   },
   {
@@ -15,7 +15,7 @@ const estudios = [
     intro: "Para conocer hábitos y evaluar satisfacción",
     description:
       "Se aplicaron a través de Google Forms a los colonos de los fraccionamientos para conocer sus habitos de separación, participación en el programa y evaluar su visión del programa. Los resultados reportan que las familias están satisfechas.",
-    image: galleryPlaceholder,
+    image: invGen,
     link: "#",
   },
   {
@@ -23,7 +23,7 @@ const estudios = [
     intro: "Acopiador a través de Ecolana",
     description:
       "Se buscaron acopiadores/recicladores en el estado y dado que no se localizaron, se contactó a la empresa Tetrapak para que nos orientara sobre el material y a través de Ecolana se formalizó un acopiador.",
-    image: galleryPlaceholder,
+    image: invGen,
     link: "#",
   },
 ];

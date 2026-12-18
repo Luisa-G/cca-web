@@ -1,54 +1,54 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import galleryPlaceholder from "@/assets/images/gallery-2.png";
+
 
 // TODO: reemplazar con el contenido real en cada arreglo
 
 const videos = [
   {
-    title: "Título del video 1",
-    description: "Una frase sobre de qué trata el video.",
+    title: "Título",
+    description: "Frase",
     youtubeId: "", // ID del video de YouTube; si queda vacío se usa la imagen de respaldo
-    image: galleryPlaceholder,
+    image: "",
     url: "#",
   },
   {
-    title: "Título del video 2",
-    description: "Una frase sobre de qué trata el video.",
+    title: "Título",
+    description: "Frase",
     youtubeId: "",
-    image: galleryPlaceholder,
+    image: "",
     url: "#",
   },
 ];
 
 const leyes = [
   {
-    title: "Nombre de la ley o norma",
-    description: "Una frase sobre qué regula y por qué es relevante para el manejo de residuos.",
+    title: "Nombre de la ley",
+    description: "Explicación",
     url: "#",
   },
   {
-    title: "Nombre de la ley o norma",
-    description: "Una frase sobre qué regula y por qué es relevante para el manejo de residuos.",
+    title: "Nombre de la ley",
+    description: "Explicación",
     url: "#",
   },
   {
-    title: "Nombre de la ley o norma",
-    description: "Una frase sobre qué regula y por qué es relevante para el manejo de residuos.",
+    title: "Nombre de la ley",
+    description: "Explicación",
     url: "#",
   },
 ];
 
 const externas = [
   {
-    title: "Título de la investigación 1",
-    autoria: "Autoría o institución",
-    description: "Pequeña explicación de qué investigó y por qué vale la pena leerla.",
+    title: "Investigación",
+    autoria: "Autor",
+    description: "Explicación",
     url: "#",
   },
   {
-    title: "Título de la investigación 2",
-    autoria: "Autoría o institución",
-    description: "Pequeña explicación de qué investigó y por qué vale la pena leerla.",
+    title: "Investigación",
+    autoria: "Autor",
+    description: "Explicación",
     url: "#",
   },
 ];

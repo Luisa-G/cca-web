@@ -1,6 +1,6 @@
 import { Clock } from "lucide-react";
 import { MapaEmbed } from "@/components/MapaEmbed";
-import FotoEjemplo from '@/assets/images/gallery-3.png';
+import FotoEjemplo from '@/assets/images/gallery-2.png';
 
 interface CentroAcopio {
   nombre: string;

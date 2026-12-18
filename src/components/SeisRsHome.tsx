@@ -1,6 +1,6 @@
 import { Link } from 'wouter';
 // TODO: coloca la imagen principal de las 6Rs en esta ruta (o ajusta el import)
-import seisRsImg from '@/assets/images/gallery-3.png';
+import seisRsImg from '@/assets/images/hero-6rs.png';
 
 // TODO: reemplaza cada "descripcion" con el texto del documento de las 6Rs.
 // El orden y los nombres son los que aparecen en el sitio actual.

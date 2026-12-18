@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Phone } from "lucide-react";
-import galleryPlaceholder from "@/assets/images/gallery-2.png";
+import logo from "@/assets/images/logo-gen.png";
 import {
   Carousel,
   CarouselContent,
@@ -21,31 +21,31 @@ interface Aliado {
 const ALIADOS: Aliado[] = [
   {
     nombre: "Ecorecickla",
-    logo: galleryPlaceholder,
+    logo: logo,
     url: "https://www.ecorecikla.com/ ",
     info: "Artículos electrónicos",
   },
   {
     nombre: "Ceredil",
-    logo: galleryPlaceholder,
+    logo: logo,
     url: "",
     info: "Lentes",
   },
   {
     nombre: "Club de Leones",
-    logo: galleryPlaceholder,
+    logo: logo,
     telefono: "614 000 0000",
   },
   {
     nombre: "Medicamentos para donar",
-    logo: galleryPlaceholder,
-    url: "https://example.com",
+    logo: logo,
+    url: "",
     info: ["Papel y cartón", "Vidrio", "Aluminio", "PET"],
     telefono: "614 000 0000",
   },
   {
     nombre: "Organización ejemplo 5",
-    logo: galleryPlaceholder,
+    logo: logo,
     info: "Nunca lo tires al drenaje.",
   },
 ];
