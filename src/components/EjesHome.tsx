@@ -19,7 +19,7 @@ const EJES = [
   },
   {
     titulo: 'Comparte',
-    texto: 'Si ya no lo necesitas, ¡compártelo! Para alguien más puede ser muy valioso.',
+    texto: 'Si ya no lo necesitas, ¡compártelo! Puede ser muy valioso para alguien más.',
     href: '/que-hacemos',
     icono: Share2,
   },
