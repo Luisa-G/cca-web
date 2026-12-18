@@ -13,10 +13,10 @@ export default function Home() {
     <div className="min-h-screen bg-background">
       <main>
         <HeroBanner />
+        <ImpactMetrics />
         <MisionHome />
         <SeisRsHome />
         <EjesHome />
-        <ImpactMetrics />
         <TomaAccionHome />
         <Referencias />
       </main>

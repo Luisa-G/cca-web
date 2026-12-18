@@ -51,6 +51,14 @@ export function Transparencia() {
           />
         </div>
         <a
+          href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHHilBvTHA&#x2F;d0fEr7Ez1yZXxYObDRd_3g&#x2F;view?utm_content=DAHHilBvTHA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block w-fit mx-auto text-sm text-muted-foreground hover:text-primary transition-colors duration-200"
+        >
+          Transparencia
+        </a>
+        <a
           href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHcJIs6B9Y&#x2F;-4Hd9hbkLO_LthtrLi0khA&#x2F;view?utm_content=DAHcJIs6B9Y&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link"
           target="_blank"
           rel="noopener noreferrer"
@@ -58,9 +66,60 @@ export function Transparencia() {
         >
           Informe Anual 2025
         </a>
+        
+        <div
+          style={{
+            position: 'relative',
+            width: '50%',
+            height: '0',
+            paddingTop: '129.4118%',
+            paddingBottom: '0',
+            boxShadow: '0 2px 8px 0 rgba(63,69,81,0.16)',
+            marginTop: '1.6em',
+            marginBottom: '0.9em',
+            overflow: 'hidden',
+            borderRadius: '8px',
+            willChange: 'transform',
+          }}
+        >
+          <iframe
+            loading="lazy"
+            style={{
+              position: 'absolute',
+              width: '100%',
+              height: '100%',
+              top: 0,
+              left: 0,
+              border: 'none',
+              padding: 0,
+              margin: 0,
+            }}
+            src="https://www.canva.com/design/DAHdF9fMCh0/jme4YumZkmsz0LUdqg7-sw/view?embed"
+            allow="fullscreen"
+          />
+        </div>
+        <a
+          href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHdF9fMCh0&#x2F;jme4YumZkmsz0LUdqg7-sw&#x2F;view?utm_content=DAHdF9fMCh0&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank"
+          rel="noopener"
+        >
+          Informe Anual 2023
+        </a>
+
+        <a
+          href="https://canva.link/ntrlzcgu70x58zy"
+          target="_blank"
+          rel="noopener"
+        >
+          Donatarias
+        </a>
+
+
+
       </div>
     </section>
   );
 }
+
+
 
 

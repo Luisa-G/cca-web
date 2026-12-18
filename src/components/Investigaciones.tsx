@@ -3,26 +3,26 @@ import galleryPlaceholder from "@/assets/images/gallery-2.png";
 // TODO: reemplazar con los tres estudios reales de CCA
 const estudios = [
   {
-    title: "Título del estudio 1",
-    intro: "Una frase que resuma el hallazgo principal",
+    title: "Vidrio",
+    intro: "Investigación para conocer consumo de vidrio",
     description:
-      "Describe en dos o tres frases qué se investigó, cómo y qué se encontró sobre materiales reciclables.",
+      "Se hizo una investigación para conocer el consumo de vidrio en los hogares de ingreso medio alto, con el fin de diseñar un programa para recolectar, reusar y reciclar vidrio en la ciudad de Chihuahua. Resultados: 1,800 frascos se han reutilizados y 42 floreros han reutilizados.",
     image: galleryPlaceholder,
     link: "#", // PDF en /public o enlace externo
   },
   {
-    title: "Título del estudio 2",
-    intro: "Una frase que resuma el hallazgo principal",
+    title: "Encuestas Reciclables Domésticos",
+    intro: "Para conocer hábitos y evaluar satisfacción",
     description:
-      "Describe en dos o tres frases qué se investigó, cómo y qué se encontró sobre materiales reciclables.",
+      "Se aplicaron a través de Google Forms a los colonos de los fraccionamientos para conocer sus habitos de separación, participación en el programa y evaluar su visión del programa. Los resultados reportan que las familias están satisfechas.",
     image: galleryPlaceholder,
     link: "#",
   },
   {
-    title: "Título del estudio 3",
-    intro: "Una frase que resuma el hallazgo principal",
+    title: "Acopio y reciclaje Tetrapak",
+    intro: "Acopiador a través de Ecolana",
     description:
-      "Describe en dos o tres frases qué se investigó, cómo y qué se encontró sobre materiales reciclables.",
+      "Se buscaron acopiadores/recicladores en el estado y dado que no se localizaron, se contactó a la empresa Tetrapak para que nos orientara sobre el material y a través de Ecolana se formalizó un acopiador.",
     image: galleryPlaceholder,
     link: "#",
   },
