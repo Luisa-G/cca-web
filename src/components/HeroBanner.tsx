@@ -30,7 +30,7 @@ export function HeroBanner() {
           </h1>
           <p className="text-md md:text-lg text-white/90 pb-6">
             El Centro de Cultura Ambiental de Chihuahua A. C. contribuye a la toma de conciencia
-            sobre el cuidado del medio ambiente de los chihuahuenses.
+            sobre el cuidado del medio ambiente de los chihuahuenses
           </p>
 
           <div className="flex flex-wrap gap-3">
